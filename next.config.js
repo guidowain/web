@@ -3,6 +3,9 @@ const nextConfig = {
   turbopack: {
     root: __dirname,
   },
+  outputFileTracingIncludes: {
+    '/emdj': ['./data/emdj/**'],
+  },
   images: {
     remotePatterns: [
       {
